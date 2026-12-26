@@ -19,9 +19,9 @@ The [form page](html/form.html) demonstrates:
 
 ### Personal Details
 
-![Personal details form](html/res/Screenshot%202026-12-26%20134001.png)
+![Personal details form](html/res/preview1.png)
 
 ### Choices and Additional Information
 
-![Form choices and additional information](html/res/Screenshot%202026-12-26%20134055.png)
+![Form choices and additional information](html/res/preview2.png)
 
