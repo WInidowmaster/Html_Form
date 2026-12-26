@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vacation Booking</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Plan your next vacation</h1>
+      <p>Tell us what you have in mind and we’ll help make it happen.</p>
+    </header>
+
+    <main>
+      <form action="#" method="post">
+        <fieldset>
+          <legend>Trip details</legend>
+
+          <p>
+            <label for="destination">Destination</label><br />
+            <input
+              type="text"
+              id="destination"
+              name="destination"
+              placeholder="Where would you like to go?"
+              autocomplete="off"
+              required
+            />
+          </p>
+
+          <p>
+            <label for="departure">Departure date</label><br />
+            <input type="date" id="departure" name="departure" required />
+          </p>
+
+          <p>
+            <label for="return">Return date</label><br />
+            <input type="date" id="return" name="return" required />
+          </p>
+
+          <p>
+            <label for="travelers">Number of travelers</label><br />
+            <input
+              type="number"
+              id="travelers"
+              name="travelers"
+              min="1"
+              max="20"
+              value="1"
+              required
+            />
+          </p>
+
+          <p>
+            <label for="vacation-type">Type of vacation</label><br />
+            <select id="vacation-type" name="vacation-type" required>
+              <option value="" selected disabled>Choose a vacation type</option>
+              <option value="beach">Beach getaway</option>
+              <option value="adventure">Adventure trip</option>
+              <option value="city">City break</option>
+              <option value="cruise">Cruise</option>
+              <option value="family">Family vacation</option>
+              <option value="other">Other</option>
+            </select>
+          </p>
+
+          <p>
+            <label for="budget">Approximate budget per person</label><br />
+            <select id="budget" name="budget" required>
+              <option value="" selected disabled>Select a budget</option>
+              <option value="under-1000">Under $1,000</option>
+              <option value="1000-2500">$1,000–$2,500</option>
+              <option value="2500-5000">$2,500–$5,000</option>
+              <option value="over-5000">Over $5,000</option>
+            </select>
+          </p>
+        </fieldset>
+
+        <fieldset>
+          <legend>Your details</legend>
+
+          <p>
+            <label for="name">Full name</label><br />
+            <input
+              type="text"
+              id="name"
+              name="name"
+              autocomplete="name"
+              required
+            />
+          </p>
+
+          <p>
+            <label for="email">Email address</label><br />
+            <input
+              type="email"
+              id="email"
+              name="email"
+              autocomplete="email"
+              required
+            />
+          </p>
+
+          <p>
+            <label for="phone">Phone number (optional)</label><br />
+            <input
+              type="tel"
+              id="phone"
+              name="phone"
+              autocomplete="tel"
+            />
+          </p>
+
+          <p>
+            <label for="requests">Special requests (optional)</label><br />
+            <textarea
+              id="requests"
+              name="requests"
+              rows="5"
+              placeholder="Share any preferences or special requirements."
+            ></textarea>
+          </p>
+        </fieldset>
+
+        <p>
+          <button type="submit">Request a vacation quote</button>
+        </p>
+      </form>
+    </main>
+  </body>
+</html>

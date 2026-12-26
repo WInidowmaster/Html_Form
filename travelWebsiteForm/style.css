@@ -1,0 +1,158 @@
+:root {
+  --primary: #1f6f78;
+  --primary-dark: #15545b;
+  --accent: #f3a712;
+  --text: #20343a;
+  --muted: #68777b;
+  --surface: #ffffff;
+  --border: #d7e1e3;
+  --background: #edf5f5;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: Arial, Helvetica, sans-serif;
+  color: var(--text);
+  background:
+    radial-gradient(circle at top left, rgba(243, 167, 18, 0.15), transparent 30rem),
+    linear-gradient(135deg, #dbeeed 0%, var(--background) 100%);
+}
+
+header {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 48px 24px 24px;
+  text-align: center;
+}
+
+header h1 {
+  margin: 0 0 10px;
+  color: var(--primary-dark);
+  font-size: clamp(2rem, 5vw, 3.25rem);
+  letter-spacing: -0.04em;
+}
+
+header p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 1.05rem;
+}
+
+main {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 0 24px 48px;
+}
+
+form {
+  padding: 32px;
+  border: 1px solid rgba(31, 111, 120, 0.12);
+  border-radius: 18px;
+  background: var(--surface);
+  box-shadow: 0 18px 50px rgba(32, 52, 58, 0.12);
+}
+
+fieldset {
+  margin: 0 0 28px;
+  padding: 22px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+fieldset:last-of-type {
+  margin-bottom: 20px;
+}
+
+legend {
+  padding: 0 8px;
+  color: var(--primary-dark);
+  font-size: 1.12rem;
+  font-weight: 700;
+}
+
+form p {
+  margin: 0 0 18px;
+}
+
+form p:last-child {
+  margin-bottom: 0;
+}
+
+label {
+  display: inline-block;
+  margin-bottom: 7px;
+  font-weight: 700;
+  font-size: 0.92rem;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 12px 13px;
+  font: inherit;
+  color: var(--text);
+  background: #fff;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: none;
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(31, 111, 120, 0.14);
+}
+
+textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+button {
+  width: 100%;
+  border: 0;
+  border-radius: 9px;
+  padding: 14px 20px;
+  color: #fff;
+  background: var(--primary);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 8px 18px rgba(31, 111, 120, 0.22);
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+button:hover {
+  background: var(--primary-dark);
+  transform: translateY(-1px);
+}
+
+button:active {
+  transform: translateY(0);
+}
+
+@media (max-width: 600px) {
+  header {
+    padding-top: 32px;
+  }
+
+  main {
+    padding: 0 12px 28px;
+  }
+
+  form {
+    padding: 18px;
+  }
+
+  fieldset {
+    padding: 16px 12px;
+  }
+}
