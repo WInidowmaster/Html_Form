@@ -1,0 +1,142 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Form Elements</title>
+</head>
+<body bgcolor="lightyellow">
+    <h1>HTML Form Example</h1>
+
+    <form action="#" method="get">
+        <fieldset>
+            <legend>Personal Details</legend>
+
+            <label for="full-name">Full Name:</label>
+            <input type="text" id="full-name" name="fullName" placeholder="Enter your name" autocomplete="name" required>
+            <br><br>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" placeholder="example@email.com" autocomplete="email" required>
+            <br><br>
+
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password" minlength="8" required>
+            <br><br>
+
+            <label for="phone">Phone:</label>
+            <input type="tel" id="phone" name="phone" placeholder="+91 98765 43210">
+            <br><br>
+
+            <label for="website">Website:</label>
+            <input type="url" id="website" name="website" placeholder="https://example.com">
+            <br><br>
+
+            <label for="age">Age:</label>
+            <input type="number" id="age" name="age" min="1" max="120">
+            <br><br>
+
+            <label for="birth-date">Birth Date:</label>
+            <input type="date" id="birth-date" name="birthDate">
+            <br><br>
+
+            <label for="birth-time">Birth Time:</label>
+            <input type="time" id="birth-time" name="birthTime">
+            <br><br>
+
+            <label for="appointment">Appointment:</label>
+            <input type="datetime-local" id="appointment" name="appointment">
+            <br><br>
+
+            <label for="month">Favorite Month:</label>
+            <input type="month" id="month" name="month">
+            <br><br>
+
+            <label for="week">Favorite Week:</label>
+            <input type="week" id="week" name="week">
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>Choices</legend>
+
+            <p>Gender:</p>
+            <input type="radio" id="male" name="gender" value="male">
+            <label for="male">Male</label>
+
+            <input type="radio" id="female" name="gender" value="female">
+            <label for="female">Female</label>
+
+            <input type="radio" id="other-gender" name="gender" value="other">
+            <label for="other-gender">Other</label>
+            <br><br>
+
+            <p>Skills:</p>
+            <input type="checkbox" id="html" name="skills" value="html">
+            <label for="html">HTML</label>
+
+            <input type="checkbox" id="css" name="skills" value="css">
+            <label for="css">CSS</label>
+
+            <input type="checkbox" id="javascript" name="skills" value="javascript">
+            <label for="javascript">JavaScript</label>
+            <br><br>
+
+            <label for="course">Course:</label>
+            <select id="course" name="course">
+                <option value="">-- Select a course --</option>
+                <optgroup label="Frontend">
+                    <option value="html">HTML</option>
+                    <option value="css">CSS</option>
+                </optgroup>
+                <optgroup label="Programming">
+                    <option value="javascript">JavaScript</option>
+                    <option value="python">Python</option>
+                </optgroup>
+            </select>
+            <br><br>
+
+            <label for="city">City:</label>
+            <input type="text" id="city" name="city" list="cities">
+            <datalist id="cities">
+                <option value="Delhi">
+                <option value="Mumbai">
+                <option value="Bangalore">
+                <option value="Chennai">
+            </datalist>
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>Other Information</legend>
+
+            <label for="color">Favorite Color:</label>
+            <input type="color" id="color" name="color" value="#0000ff">
+            <br><br>
+
+            <label for="range">Experience (years):</label>
+            <input type="range" id="range" name="experience" min="0" max="20" value="5">
+            <br><br>
+
+            <label for="resume">Upload Resume:</label>
+            <input type="file" id="resume" name="resume" accept=".pdf,.doc,.docx">
+            <br><br>
+
+            <label for="message">Message:</label>
+            <br>
+            <textarea id="message" name="message" rows="5" cols="40" placeholder="Write your message here..." maxlength="500"></textarea>
+
+            <input type="hidden" name="formType" value="student-registration">
+        </fieldset>
+
+        <br>
+        <button type="submit">Submit Form</button>
+        <button type="reset">Reset Form</button>
+    </form>
+</body>
+</html>
+
+
